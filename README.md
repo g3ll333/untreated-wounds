@@ -1,5 +1,7 @@
 # UntreatedWounds
 
+Click here to enter the archive: https://g3ll333.github.io/UntreatedWounds/
+
 A safe space for unseen wounds. Read the hidden pains of others, or leave your own memory behind, and let it heal.
 
 
